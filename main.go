@@ -2,10 +2,12 @@ package main
 
 import "fmt"
 
+
 func main() {
 	test()
 	test2()
 	test3()
+	loop()
 }
 
 func test() {
